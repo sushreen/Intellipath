@@ -286,7 +286,7 @@ This project is licensed under the MIT License.
 
 ## 👩‍💻 Author
 
-### Pragnya Priyadarshani Dash
+### 
 
 Passionate about Artificial Intelligence, Personalized Learning, and Educational Technology.
 
